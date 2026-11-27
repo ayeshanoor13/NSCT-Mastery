@@ -1,0 +1,238 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated student profile and academic preferences",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "email": { "type": "string", "format": "email", "maxLength": 180 },
+        "university": { "type": "string", "maxLength": 160 },
+        "degreeProgram": { "type": "string", "enum": ["BS Computer Science", "BS Software Engineering", "BS Information Technology", "BS Artificial Intelligence", "BS Data Science", "Other Computing"] },
+        "semester": { "type": "string", "maxLength": 40 },
+        "targetExamDate": { "type": "string", "maxLength": 32 },
+        "themePreference": { "type": "string", "enum": ["light", "dark"] },
+        "studyStreakDays": { "type": "number" },
+        "lastStudyDate": { "type": "string", "maxLength": 32 },
+        "totalStudySeconds": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "email", "degreeProgram", "themePreference", "studyStreakDays", "totalStudySeconds", "createdAt", "updatedAt"]
+    },
+    "TopicProgress": {
+      "title": "TopicProgress",
+      "description": "Per-user completion and study tracking for a syllabus topic",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "subjectId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "topicId": { "type": "string", "maxLength": 96, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "completed": { "type": "boolean" },
+        "notesRead": { "type": "boolean" },
+        "studySeconds": { "type": "number" },
+        "completedAt": { "type": "string", "maxLength": 64 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "subjectId", "topicId", "completed", "notesRead", "studySeconds", "updatedAt"]
+    },
+    "PracticeSession": {
+      "title": "PracticeSession",
+      "description": "Completed MCQ practice session record with subject/topic/difficulty telemetry",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "mode": { "type": "string", "maxLength": 48 },
+        "subjectId": { "type": "string", "maxLength": 64 },
+        "topicId": { "type": "string", "maxLength": 96 },
+        "difficultyFilter": { "type": "string", "maxLength": 32 },
+        "totalQuestions": { "type": "number" },
+        "correctCount": { "type": "number" },
+        "wrongCount": { "type": "number" },
+        "unattemptedCount": { "type": "number" },
+        "timeSpentSeconds": { "type": "number" },
+        "subjectBreakdown": { "type": "object" },
+        "difficultyBreakdown": { "type": "object" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "mode", "totalQuestions", "correctCount", "wrongCount", "unattemptedCount", "timeSpentSeconds", "createdAt"]
+    },
+    "MockExamAttempt": {
+      "title": "MockExamAttempt",
+      "description": "Full-length NSCT CBT mock examination attempt and official-blueprint evaluation",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "status": { "type": "string", "enum": ["in_progress", "completed"] },
+        "totalQuestions": { "type": "number" },
+        "durationMinutes": { "type": "number" },
+        "score": { "type": "number" },
+        "percentage": { "type": "number" },
+        "correctCount": { "type": "number" },
+        "wrongCount": { "type": "number" },
+        "unattemptedCount": { "type": "number" },
+        "timeConsumedSeconds": { "type": "number" },
+        "performanceTier": { "type": "string", "maxLength": 64 },
+        "subjectBreakdown": { "type": "object" },
+        "topicBreakdown": { "type": "object" },
+        "questionIds": { "type": "array" },
+        "answers": { "type": "object" },
+        "markedForReview": { "type": "array" },
+        "startedAt": { "type": "string", "format": "date-time" },
+        "completedAt": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["userId", "status", "totalQuestions", "durationMinutes", "score", "percentage", "correctCount", "wrongCount", "unattemptedCount", "timeConsumedSeconds", "startedAt"]
+    },
+    "BookmarkItem": {
+      "title": "BookmarkItem",
+      "description": "Bookmarked MCQ question saved by a student",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "questionId": { "type": "string", "maxLength": 96, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "subjectId": { "type": "string", "maxLength": 64 },
+        "topicId": { "type": "string", "maxLength": 96 },
+        "note": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "questionId", "subjectId", "topicId", "createdAt"]
+    },
+    "MistakeRecord": {
+      "title": "MistakeRecord",
+      "description": "Personal mistake notebook entry with spaced repetition scheduling",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "questionId": { "type": "string", "maxLength": 96, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "subjectId": { "type": "string", "maxLength": 64 },
+        "topicId": { "type": "string", "maxLength": 96 },
+        "lastWrongOption": { "type": "number" },
+        "correctOption": { "type": "number" },
+        "failedAttempts": { "type": "number" },
+        "masteryStatus": { "type": "string", "enum": ["needs_review", "practiced", "mastered"] },
+        "nextReviewAt": { "type": "string", "maxLength": 64 },
+        "lastRevisionAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "questionId", "subjectId", "topicId", "lastWrongOption", "correctOption", "failedAttempts", "masteryStatus", "lastRevisionAt"]
+    },
+    "CustomQuestion": {
+      "title": "CustomQuestion",
+      "description": "Admin-managed or bulk-imported MCQ question",
+      "type": "object",
+      "properties": {
+        "subjectId": { "type": "string", "maxLength": 64 },
+        "topicId": { "type": "string", "maxLength": 96 },
+        "difficulty": { "type": "number" },
+        "questionType": { "type": "string", "enum": ["conceptual", "application", "advanced", "expert"] },
+        "concept": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "statement": { "type": "string", "minLength": 10, "maxLength": 2000 },
+        "codeSnippet": { "type": "string", "maxLength": 3000 },
+        "codeLanguage": { "type": "string", "maxLength": 32 },
+        "options": { "type": "array" },
+        "correctIndex": { "type": "number" },
+        "explanation": { "type": "string", "minLength": 10, "maxLength": 3000 },
+        "wrongOptionExplanations": { "type": "array" },
+        "isScenario": { "type": "boolean" },
+        "isNumerical": { "type": "boolean" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["subjectId", "topicId", "difficulty", "concept", "statement", "options", "correctIndex", "explanation", "wrongOptionExplanations", "createdBy", "createdAt"]
+    },
+    "CustomResource": {
+      "title": "CustomResource",
+      "description": "Admin-curated external YouTube or written documentation resource",
+      "type": "object",
+      "properties": {
+        "subjectId": { "type": "string", "maxLength": 64 },
+        "topicId": { "type": "string", "maxLength": 96 },
+        "title": { "type": "string", "minLength": 2, "maxLength": 200 },
+        "provider": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "resourceType": { "type": "string", "enum": ["video", "documentation"] },
+        "difficulty": { "type": "string", "maxLength": 32 },
+        "url": { "type": "string", "minLength": 8, "maxLength": 500 },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["subjectId", "topicId", "title", "provider", "resourceType", "difficulty", "url", "createdBy", "createdAt"]
+    },
+    "ExamBlueprintConfig": {
+      "title": "ExamBlueprintConfig",
+      "description": "Admin-configurable mock exam simulator settings",
+      "type": "object",
+      "properties": {
+        "totalQuestions": { "type": "number" },
+        "durationMinutes": { "type": "number" },
+        "weights": { "type": "object" },
+        "updatedBy": { "type": "string", "maxLength": 128 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["totalQuestions", "durationMinutes", "weights", "updatedBy", "updatedAt"]
+    },
+    "FeedbackSubmission": {
+      "title": "FeedbackSubmission",
+      "description": "Student feedback or question errata submission",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "email": { "type": "string", "maxLength": 180 },
+        "category": { "type": "string", "maxLength": 64 },
+        "message": { "type": "string", "minLength": 5, "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "name", "email", "category", "message", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private student profile documents"
+    },
+    "/admins/{userId}": {
+      "schema": "AdminRegistry",
+      "description": "Trusted administrator UIDs"
+    },
+    "/topicProgress/{progressId}": {
+      "schema": { "$ref": "#/entities/TopicProgress" },
+      "description": "Per-user syllabus topic completion records"
+    },
+    "/practiceSessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/PracticeSession" },
+      "description": "Per-user completed MCQ practice sessions"
+    },
+    "/mockExams/{examId}": {
+      "schema": { "$ref": "#/entities/MockExamAttempt" },
+      "description": "Per-user full-length mock examination attempts"
+    },
+    "/bookmarks/{bookmarkId}": {
+      "schema": { "$ref": "#/entities/BookmarkItem" },
+      "description": "Per-user bookmarked MCQs"
+    },
+    "/mistakes/{mistakeId}": {
+      "schema": { "$ref": "#/entities/MistakeRecord" },
+      "description": "Per-user personal mistake notebook records"
+    },
+    "/customQuestions/{questionId}": {
+      "schema": { "$ref": "#/entities/CustomQuestion" },
+      "description": "Admin-managed additional MCQs"
+    },
+    "/questionBank/{questionId}": {
+      "schema": { "$ref": "#/entities/CustomQuestion" },
+      "description": "Official curriculum-mapped NSCT MCQ bank persisted in Firestore"
+    },
+    "/customResources/{resourceId}": {
+      "schema": { "$ref": "#/entities/CustomResource" },
+      "description": "Admin-managed study resources"
+    },
+    "/examConfig/{configId}": {
+      "schema": { "$ref": "#/entities/ExamBlueprintConfig" },
+      "description": "Mock examination blueprint configuration"
+    },
+    "/feedback/{feedbackId}": {
+      "schema": { "$ref": "#/entities/FeedbackSubmission" },
+      "description": "Student feedback and errata submissions"
+    }
+  }
+}

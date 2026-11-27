@@ -1,0 +1,6 @@
+{
+  "name": "NSCT Mastery",
+  "description": "Independent preparation platform for the HEC National Skills Competency Test (NSCT) featuring full 10-subject syllabus notes, multi-tier MCQ practice, 100-question CBT mock exams, analytics, and smart revision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

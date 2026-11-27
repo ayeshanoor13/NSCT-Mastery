@@ -1,0 +1,1300 @@
+# PROJECT: NATIONAL SKILLS COMPETENCY TEST (NSCT) – COMPLETE PREPARATION PLATFORM
+
+Act as a senior full-stack developer, UI/UX designer, educational technology architect, database engineer, and computer science subject-matter expert.
+
+I want you to develop a complete, professional, fully functional educational website dedicated to preparing Pakistani computing students for the Higher Education Commission's (HEC) National Skills Competency Test (NSCT).
+
+The website must provide comprehensive syllabus coverage, advanced-level MCQ practice, detailed explanations, topic-wise learning resources, full-length mock examinations, progress tracking, and personalized learning recommendations.
+
+This must be a real working educational platform, not merely a static frontend or a website prototype.
+
+The website should be academically rigorous and suitable for university students studying Computer Science, Software Engineering, Information Technology, Artificial Intelligence, and Data Science.
+
+---
+
+# 1. WEBSITE NAME AND IDENTITY
+
+Website name: NSCT MASTERY
+
+Tagline: Master Every Concept. Practice Every Challenge. Excel in NSCT.
+
+Purpose:
+To provide students with a centralized platform where they can study the entire official NSCT syllabus, understand difficult concepts, practice expert-level questions, and evaluate their examination readiness.
+
+Target audience:
+- BS Computer Science students
+- BS Software Engineering students
+- BS Information Technology students
+- BS Artificial Intelligence students
+- BS Data Science students
+- Other eligible computing students
+
+Language: English.
+
+Use professional academic terminology and technically accurate explanations.
+
+---
+
+# 2. OFFICIAL NSCT SYLLABUS – COMPLETE COVERAGE
+
+IMPORTANT:
+
+Use the official HEC National Skills Competency Test competency framework as the primary syllabus.
+
+Do not omit any competency area or listed topic.
+
+Do not replace the official syllabus with a generic computer science curriculum.
+
+Every topic must have:
+1. A complete study section.
+2. Conceptual explanations.
+3. Important definitions.
+4. Practical examples.
+5. Relevant diagrams where useful.
+6. Important formulas and technical details.
+7. Beginner-level MCQs.
+8. Intermediate-level MCQs.
+9. Advanced-level MCQs.
+10. Expert-level MCQs.
+11. Scenario-based questions.
+12. Recommended learning resources.
+13. Topic completion tracking.
+
+Official syllabus and weightage:
+
+## SUBJECT 1: PROBLEM SOLVING AND ANALYTICAL SKILLS – 20%
+
+This is the highest-weighted subject. Give it special importance.
+
+Cover ALL the following topics:
+
+1. Introduction to Problem Solving
+2. Problem Understanding and Analysis
+3. Logical Reasoning Fundamentals
+4. Algorithms and Flow Control
+5. Data Representation and Abstraction
+6. Pattern Recognition and Generalization
+7. Mathematical and Quantitative Reasoning
+8. Algorithmic Thinking
+9. Critical Thinking and Decision Making
+10. Debugging and Error Analysis
+11. Complexity and Efficiency Awareness
+12. Problem Solving Using Programming
+13. Data-Driven Problem Solving
+14. Creative and Innovative Thinking
+15. Real-World Problem Solving
+16. Communication and Documentation of Solutions
+
+Include:
+- Logical puzzles
+- Number sequences
+- Mathematical reasoning
+- Conditional reasoning
+- Analytical puzzles
+- Flowchart interpretation
+- Pseudocode analysis
+- Algorithm tracing
+- Pattern identification
+- Code-output prediction
+- Time complexity comparisons
+- Real-world problem scenarios
+
+Make this section particularly challenging.
+
+## SUBJECT 2: PROGRAMMING (C++ / JAVA / PYTHON) – 10%
+
+Cover ALL topics:
+
+1. Programming Fundamentals
+2. Data Types and Variables
+3. Operators and Expressions
+4. Control Structures
+5. Functions and Methods
+6. Input and Output Handling
+7. Strings and Text Processing
+8. Arrays and Collections
+9. Object-Oriented Programming
+10. Memory Management Concepts
+11. Exception and Error Handling
+12. Modules, Packages and Libraries
+13. Advanced Programming Concepts
+14. Concurrency and Parallelism (Introductory)
+15. Debugging, Testing and Optimization
+16. Software Development Practices
+
+Programming coverage must include C++, Java, and Python.
+
+Provide:
+- Code-output prediction questions
+- Find-the-error questions
+- Debugging questions
+- Syntax and semantic questions
+- Object-oriented programming scenarios
+- Recursion problems
+- Pointer and reference concepts
+- Memory allocation
+- Inheritance and polymorphism
+- Encapsulation and abstraction
+- Exception handling
+- Language comparison questions
+- Time and space efficiency questions
+
+Where applicable, ask students to identify differences between C++, Java, and Python.
+
+For code-based MCQs, display properly formatted syntax-highlighted code.
+
+## SUBJECT 3: DATA STRUCTURES AND ALGORITHMS – 10%
+
+Cover ALL topics:
+
+1. Foundations of Data Structures and Algorithms
+2. Linear Data Structures
+3. Non-Linear Data Structures
+4. Searching Algorithms
+5. Sorting Algorithms
+6. Hashing
+7. Tree Algorithms
+8. Graph Algorithms
+9. Algorithm Design Techniques
+10. Advanced Data Structures
+11. String Algorithms
+12. Complexity and Optimization
+
+Include:
+- Arrays
+- Linked lists
+- Stacks
+- Queues
+- Circular queues
+- Priority queues
+- Binary trees
+- Binary search trees
+- AVL trees
+- Heaps
+- Graph representations
+- BFS
+- DFS
+- Dijkstra's algorithm
+- Hash tables
+- Collision resolution
+- Linear search
+- Binary search
+- Bubble sort
+- Selection sort
+- Insertion sort
+- Merge sort
+- Quick sort
+- Dynamic programming
+- Greedy algorithms
+- Divide and conquer
+- Recursion
+- Big O, Big Omega and Big Theta
+
+Include complexity analysis and dry-run questions.
+
+Students must be able to trace algorithms manually.
+
+## SUBJECT 4: OPERATING SYSTEMS – 5%
+
+Cover ALL topics:
+
+1. Introduction to Operating Systems
+2. Operating System Structures
+3. Process Management
+4. CPU Scheduling
+5. Thread Management
+6. Concurrency and Synchronization
+7. Deadlocks
+8. Memory Management
+9. File System Management
+10. Secondary Storage Management
+11. Input/Output Systems
+12. Protection and Security
+
+Include:
+- Process states
+- Process control blocks
+- Threads
+- Context switching
+- FCFS scheduling
+- SJF scheduling
+- Round Robin scheduling
+- Priority scheduling
+- Scheduling calculations
+- Semaphores
+- Mutex locks
+- Critical sections
+- Race conditions
+- Deadlock conditions
+- Deadlock prevention and avoidance
+- Banker's algorithm
+- Paging
+- Segmentation
+- Virtual memory
+- Page replacement algorithms
+- FIFO
+- LRU
+- File allocation
+- Disk scheduling
+
+Include numerical problems and scheduling tables.
+
+## SUBJECT 5: SOFTWARE ENGINEERING – 10%
+
+Cover ALL topics:
+
+1. Introduction to Software Engineering
+2. Software Process Models
+3. Agile Software Development
+4. Software Requirements Engineering
+5. Software Project Management
+6. Software Design
+7. Software Architecture
+8. User Interface Design
+9. Software Implementation and Coding
+10. Software Testing
+11. Software Maintenance and Evolution
+12. Software Quality Assurance
+13. Software Metrics and Measurement
+14. Software Configuration Management
+15. Software Risk Management
+16. Software Security Engineering
+
+Include:
+- SDLC
+- Waterfall model
+- Spiral model
+- Incremental model
+- Prototyping model
+- Agile methodology
+- Scrum
+- Kanban
+- User stories
+- Functional requirements
+- Non-functional requirements
+- UML diagrams
+- Use-case diagrams
+- Class diagrams
+- Sequence diagrams
+- Design patterns
+- Software architecture styles
+- Black-box testing
+- White-box testing
+- Unit testing
+- Integration testing
+- System testing
+- Acceptance testing
+- Regression testing
+- Software maintenance
+- Version control
+- Risk assessment
+- Quality assurance
+
+Include practical software development scenarios.
+
+## SUBJECT 6: WEB DEVELOPMENT – 10%
+
+Cover ALL topics:
+
+1. Introduction to Web Development
+2. Web Architecture and Protocols
+3. HTML Fundamentals
+4. CSS Fundamentals
+5. Advanced CSS and Responsive Design
+6. JavaScript Fundamentals
+7. Advanced JavaScript
+8. Frontend Frameworks and Libraries
+9. Backend Development Fundamentals
+10. Server-Side Programming
+11. Databases for Web Applications
+12. Web Security
+13. Web Performance and Optimization
+14. Web Testing and Debugging
+15. Deployment and Hosting
+16. Web APIs and Integration
+17. Modern Web Development Practices
+
+Include:
+- Client-server architecture
+- HTTP and HTTPS
+- DNS
+- TCP/IP
+- HTML elements
+- Semantic HTML
+- Forms
+- CSS selectors
+- Flexbox
+- CSS Grid
+- Responsive design
+- JavaScript variables
+- DOM manipulation
+- Events
+- Closures
+- Promises
+- Async/await
+- ES6+
+- React fundamentals
+- Frontend frameworks
+- REST APIs
+- JSON
+- Backend architecture
+- Authentication
+- SQL integration
+- Cookies and sessions
+- CORS
+- XSS
+- CSRF
+- SQL injection
+- Web optimization
+- Hosting and deployment
+
+Include HTML, CSS and JavaScript code-output questions.
+
+## SUBJECT 7: AI / MACHINE LEARNING AND DATA ANALYTICS – 10%
+
+Cover ALL topics:
+
+1. Introduction to AI, ML and Data Analytics
+2. Mathematical Foundations
+3. Python for AI and Data Analytics
+4. Data Collection and Pre-processing
+5. Exploratory Data Analysis (EDA)
+6. Supervised Learning
+7. Ensemble Learning
+8. Unsupervised Learning
+9. Model Evaluation and Validation
+10. Feature Engineering and Selection
+11. Deep Learning Fundamentals
+12. Advanced Deep Learning
+13. Natural Language Processing
+14. Computer Vision
+15. Big Data Analytics (Introductory)
+16. Model Deployment and MLOps Basics
+17. AI Ethics, Security and Privacy
+
+Include:
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Types of learning
+- Linear regression
+- Logistic regression
+- Decision trees
+- Random forests
+- Support Vector Machines
+- K-nearest neighbors
+- Naive Bayes
+- K-means clustering
+- Hierarchical clustering
+- PCA
+- Bias and variance
+- Overfitting and underfitting
+- Cross-validation
+- Confusion matrix
+- Precision
+- Recall
+- F1-score
+- Accuracy
+- ROC-AUC
+- Gradient descent
+- Neural networks
+- CNN
+- RNN
+- Transformers
+- NLP
+- Computer vision
+- Data cleaning
+- Missing values
+- Feature scaling
+- Feature selection
+- Model deployment
+- Ethical AI
+
+Include numerical questions, mathematical reasoning, and practical ML scenarios.
+
+## SUBJECT 8: CYBER SECURITY – 5%
+
+Cover ALL topics:
+
+1. Introduction to Cyber Security
+2. Security Fundamentals and Principles
+3. Cryptography Basics
+4. Network Security
+5. Operating System Security
+6. Web Application Security
+7. Malware and Attack Techniques
+8. Authentication and Access Control
+9. Secure Software Development
+10. Wireless and Mobile Security
+11. Cloud and Virtualization Security
+12. Digital Forensics
+13. Incident Response and Management
+14. Security Monitoring and Auditing
+15. Cyber Laws and Ethics
+16. Emerging Trends in Cyber Security
+
+Include:
+- CIA triad
+- Authentication
+- Authorization
+- Encryption
+- Decryption
+- Symmetric encryption
+- Asymmetric encryption
+- Hashing
+- Digital signatures
+- Public key infrastructure
+- Firewalls
+- IDS
+- IPS
+- Malware
+- Ransomware
+- Phishing
+- Social engineering
+- SQL injection
+- Cross-site scripting
+- Access control models
+- Multi-factor authentication
+- Secure coding
+- Digital forensics
+- Incident response lifecycle
+- Security auditing
+- Cloud security
+- Zero-trust architecture
+
+Focus on conceptual understanding and attack-defense scenarios.
+
+## SUBJECT 9: DATABASES – 10%
+
+Cover ALL topics:
+
+1. Introduction to Database Systems
+2. Database System Architecture
+3. Data Models
+4. Relational Database Concepts
+5. Relational Algebra and Calculus
+6. Structured Query Language (SQL)
+7. Advanced SQL
+8. Database Design and Normalization
+9. Transaction Management
+10. Concurrency Control
+11. Recovery Management
+12. Indexing and File Organization
+13. Query Processing and Optimization
+14. Database Security
+15. Distributed Databases
+16. NoSQL and Modern Databases
+17. Data Warehousing and Data Mining (Introductory)
+
+Include:
+- DBMS fundamentals
+- ER diagrams
+- Entities and relationships
+- Primary keys
+- Foreign keys
+- Candidate keys
+- Composite keys
+- SQL commands
+- DDL
+- DML
+- DCL
+- TCL
+- SELECT
+- JOIN
+- GROUP BY
+- HAVING
+- ORDER BY
+- Subqueries
+- Aggregate functions
+- Views
+- Stored procedures
+- Triggers
+- Functional dependencies
+- 1NF
+- 2NF
+- 3NF
+- BCNF
+- ACID properties
+- Transactions
+- Serializability
+- Locks
+- Deadlocks
+- Indexing
+- B-trees
+- Query optimization
+- Database recovery
+- MongoDB
+- NoSQL databases
+- Distributed databases
+- Data warehouses
+
+Include SQL query-writing, output-prediction, normalization and transaction scenarios.
+
+## SUBJECT 10: COMPUTER NETWORKS AND CLOUD COMPUTING – 10%
+
+Cover ALL topics:
+
+1. Data Communication
+2. Computer Networks
+3. Data Link Layer
+4. Network Layer
+5. Transport Layer
+6. Application Layer
+7. Wireless Networks
+8. Cloud Computing
+9. Network Security (Networks Perspective)
+10. Next Generation Networks
+
+Include:
+- Network topologies
+- LAN, MAN and WAN
+- OSI model
+- TCP/IP model
+- Physical layer
+- Data link layer
+- Network layer
+- Transport layer
+- Application layer
+- MAC addressing
+- IP addressing
+- IPv4
+- IPv6
+- Subnetting
+- Routing
+- Switching
+- ARP
+- ICMP
+- TCP
+- UDP
+- DNS
+- DHCP
+- HTTP
+- HTTPS
+- FTP
+- SMTP
+- POP3
+- IMAP
+- Wireless communication
+- Wi-Fi
+- Bluetooth
+- Network protocols
+- Firewalls
+- Network attacks
+- Cloud architecture
+- IaaS
+- PaaS
+- SaaS
+- Public cloud
+- Private cloud
+- Hybrid cloud
+- Virtualization
+- Containers
+- Edge computing
+- Software-defined networking
+- Next-generation networks
+
+Include subnetting calculations, protocol comparisons and network troubleshooting scenarios.
+
+---
+
+# 3. COMPREHENSIVE STUDY MATERIAL SECTION
+
+Create a separate Study Resources section.
+
+This section must contain all 10 subjects and every individual syllabus topic.
+
+For EACH topic, provide:
+
+A. Conceptual Study Notes
+- Detailed explanations.
+- Definitions.
+- Important terminology.
+- Fundamental concepts.
+- Advanced concepts.
+- Practical examples.
+- Important formulas.
+- Comparison tables.
+- Common misconceptions.
+- Exam-oriented key points.
+
+B. Video Learning Resources
+
+Provide relevant YouTube learning resources.
+
+Prioritize:
+- Neso Academy
+- Gate Smashers
+- Jenny's Lectures CS/IT
+- Abdul Bari
+- freeCodeCamp
+- CS50
+- MIT OpenCourseWare
+- Stanford Online
+- 3Blue1Brown
+- StatQuest
+- Corey Schafer
+- Programming with Mosh
+
+Do not blindly generate YouTube links.
+
+Use verified video URLs or verified YouTube search links for the exact topic.
+
+Each resource should have:
+- Resource title
+- Instructor/channel
+- Topic covered
+- Difficulty level
+- Direct link
+
+C. Written Study Resources
+
+Provide links to high-quality documentation and educational material.
+
+Prioritize:
+- GeeksforGeeks
+- W3Schools
+- MDN Web Docs
+- Python Documentation
+- Java Documentation
+- C++ Reference
+- Microsoft Learn
+- IBM Documentation
+- PostgreSQL Documentation
+- MongoDB Documentation
+- OWASP
+- NIST
+- Stanford University educational resources
+- MIT OpenCourseWare
+
+Only recommend resources relevant to the selected topic.
+
+D. Recommended Study Order
+
+For every topic, indicate:
+- What to study first.
+- What concepts depend on it.
+- What to memorize.
+- What to understand practically.
+- Which concepts are frequently confused.
+- Which concepts require numerical practice.
+
+IMPORTANT:
+Do not use fake URLs or fabricated video titles.
+
+If a specific resource cannot be verified, provide a reliable search link rather than inventing a resource.
+
+---
+
+# 4. ADVANCED MCQ PRACTICE ENGINE
+
+This is one of the most important features.
+
+Create an extensive MCQ practice system.
+
+Every subject must have its own question bank.
+
+Every topic must have a separate collection of questions.
+
+Questions must be academically challenging and relevant to university-level computing examinations.
+
+Difficulty levels:
+
+LEVEL 1: FOUNDATION
+- Basic definitions.
+- Fundamental concepts.
+- Terminology.
+- Simple applications.
+
+LEVEL 2: INTERMEDIATE
+- Conceptual understanding.
+- Comparisons.
+- Application-based questions.
+- Moderate code analysis.
+
+LEVEL 3: ADVANCED
+- Complex scenarios.
+- Numerical problems.
+- Algorithm tracing.
+- Debugging.
+- Multi-concept questions.
+
+LEVEL 4: EXPERT
+- University final-examination-level questions.
+- Tricky conceptual questions.
+- Complex code-output prediction.
+- Multi-step reasoning.
+- Advanced numerical problems.
+- Real-world technical scenarios.
+- Questions combining multiple concepts.
+
+LEVEL 5: CHALLENGE
+- Highly analytical questions.
+- Complex case studies.
+- Multiple-concept integration.
+- Subtle technical distinctions.
+- Optimization problems.
+- Difficult algorithmic reasoning.
+
+Every question must contain:
+
+1. Question statement.
+2. Four answer choices (A, B, C, D).
+3. One correct answer unless the question explicitly states otherwise.
+4. Correct answer.
+5. Detailed explanation.
+6. Explanation of why the other three options are incorrect.
+7. Difficulty level.
+8. Subject name.
+9. Topic name.
+10. Concept being tested.
+
+Never create ambiguous questions.
+
+Never create multiple correct options accidentally.
+
+Avoid repetitive questions.
+
+Do not generate meaningless questions just to increase the question count.
+
+Prioritize accuracy, conceptual depth and examination relevance.
+
+Build the question bank in a structured and expandable format.
+
+Target at least 100 quality questions per major subject initially, with the ability to expand the bank significantly.
+
+Allow the student to generate new practice sets dynamically from the available question bank.
+
+---
+
+# 5. DIFFERENT PRACTICE MODES
+
+Create the following practice modes:
+
+1. Topic-wise Practice
+2. Subject-wise Practice
+3. Difficulty-wise Practice
+4. Mixed MCQ Practice
+5. Advanced Practice
+6. Expert Challenge
+7. Previously Incorrect Questions
+8. Bookmarked Questions
+9. Randomized Practice
+10. Timed Practice
+11. Weak Area Practice
+
+Students must be able to select:
+- Subject
+- Topic
+- Difficulty
+- Number of questions
+- Timed or untimed mode
+
+After answering each question, provide the explanation.
+
+Also provide an option to attempt the entire test first and reveal explanations after submission.
+
+---
+
+# 6. FULL-LENGTH NSCT MOCK EXAMINATION SIMULATOR
+
+Build a professional computer-based examination interface.
+
+The mock test should follow the official competency weight distribution.
+
+Use the following 100-question practice blueprint:
+
+| Subject | Weightage | Questions |
+|---|---:|---:|
+| Problem Solving and Analytical Skills | 20% | 20 |
+| Programming | 10% | 10 |
+| Data Structures and Algorithms | 10% | 10 |
+| Databases | 10% | 10 |
+| Computer Networks and Cloud Computing | 10% | 10 |
+| Software Engineering | 10% | 10 |
+| Web Development | 10% | 10 |
+| AI, ML and Data Analytics | 10% | 10 |
+| Operating Systems | 5% | 5 |
+| Cyber Security | 5% | 5 |
+| TOTAL | 100% | 100 |
+
+Practice examination duration: 120 minutes.
+
+Clearly label these settings as the practice simulator configuration and allow administrators to update them if the official examination pattern changes.
+
+The exam interface must include:
+
+- Countdown timer.
+- Question navigation palette.
+- Next question button.
+- Previous question button.
+- Mark for review.
+- Clear response.
+- Save answer automatically.
+- Attempted question indicator.
+- Unattempted question indicator.
+- Review question indicator.
+- Submit examination button.
+- Confirmation before final submission.
+
+Do not display explanations during the examination.
+
+After submission, display:
+
+1. Total score.
+2. Percentage.
+3. Correct answers.
+4. Incorrect answers.
+5. Unattempted questions.
+6. Subject-wise performance.
+7. Topic-wise performance.
+8. Time consumed.
+9. Accuracy percentage.
+10. Performance classification.
+11. Weakest subjects.
+12. Strongest subjects.
+13. Recommended revision topics.
+
+Provide a detailed answer review with explanations.
+
+Allow students to retake the mock exam using a newly randomized set of questions.
+
+---
+
+# 7. PERSONALIZED STUDENT DASHBOARD
+
+Create a dashboard displaying:
+
+- Total questions attempted.
+- Total questions answered correctly.
+- Total questions answered incorrectly.
+- Overall accuracy.
+- Total study time.
+- Completed topics.
+- Remaining topics.
+- Mock examination history.
+- Current performance level.
+- Subject-wise progress.
+- Weak topics.
+- Strong topics.
+- Bookmarked questions.
+- Recent activity.
+- Recommended next study session.
+
+Use visual progress bars and professional charts.
+
+Track progress separately for all 10 subjects.
+
+Provide a study streak feature.
+
+---
+
+# 8. PERFORMANCE ANALYTICS
+
+Create an intelligent performance analysis system.
+
+After every practice session and mock exam, calculate:
+
+- Accuracy by subject.
+- Accuracy by topic.
+- Accuracy by difficulty.
+- Average response time.
+- Question-solving efficiency.
+- Improvement over previous attempts.
+
+Identify topics where students repeatedly make mistakes.
+
+Generate recommendations such as:
+
+"You have low accuracy in Database Normalization. Revise 2NF, 3NF and BCNF before attempting advanced questions."
+
+Recommendations must be based on actual student performance.
+
+Do not generate fake performance data.
+
+---
+
+# 9. SMART REVISION SYSTEM
+
+Create a dedicated revision section.
+
+Features:
+
+- Automatically save incorrectly answered questions.
+- Save bookmarked questions.
+- Generate revision tests.
+- Reattempt previous incorrect questions.
+- Show previously viewed explanations.
+- Track repeated mistakes.
+- Provide spaced-repetition revision reminders.
+
+Include a personal mistake notebook.
+
+Each student should have a record of:
+- Question attempted.
+- Incorrect answer.
+- Correct answer.
+- Explanation.
+- Number of failed attempts.
+- Last revision date.
+
+---
+
+# 10. SEARCH AND SYLLABUS EXPLORER
+
+Create a powerful search function.
+
+Students should be able to search for:
+
+- Any subject.
+- Any topic.
+- Any programming concept.
+- Any algorithm.
+- Any technical term.
+- Any question.
+- Any study resource.
+
+Provide filters for:
+- Subject.
+- Topic.
+- Difficulty.
+- Resource type.
+- Learning status.
+
+Build an expandable syllabus tree.
+
+Example:
+
+Data Structures and Algorithms
+  - Linear Data Structures
+    - Arrays
+    - Linked Lists
+    - Stacks
+    - Queues
+  - Non-Linear Data Structures
+    - Trees
+    - Graphs
+  - Searching Algorithms
+  - Sorting Algorithms
+
+Every topic should open its own study and practice page.
+
+---
+
+# 11. USER INTERFACE AND DESIGN
+
+The design must look like a premium international educational platform.
+
+Visual inspiration:
+- Coursera
+- Brilliant.org
+- LeetCode
+- HackerRank
+- Quizlet
+- modern university learning management systems
+
+Design requirements:
+
+- Professional academic appearance.
+- Clean and minimal layout.
+- Modern typography.
+- Excellent readability.
+- Responsive design.
+- Dark mode and light mode.
+- Smooth transitions.
+- Proper spacing.
+- Professional icons.
+- Interactive charts.
+- Attractive cards.
+- Clear navigation.
+
+Use a dark navy and blue academic color scheme with subtle gradients.
+
+Avoid:
+- Excessive animations.
+- Unnecessary decorative elements.
+- Cluttered dashboards.
+- Childish graphics.
+- Excessive bright colors.
+
+The website must be fully responsive on:
+- Desktop
+- Laptop
+- Tablet
+- Mobile
+
+---
+
+# 12. WEBSITE PAGES
+
+Create these pages:
+
+1. Landing Page
+2. Student Registration
+3. Login
+4. Student Dashboard
+5. Complete Syllabus
+6. Subject Details
+7. Topic Study Pages
+8. Study Resources Library
+9. MCQ Practice
+10. Advanced Practice
+11. Expert Challenge
+12. Full-Length Mock Examination
+13. Examination Results
+14. Performance Analytics
+15. Revision Center
+16. Bookmarked Questions
+17. Personal Mistake Notebook
+18. Profile and Settings
+19. About NSCT
+20. Contact and Feedback
+
+The landing page should explain the platform and provide quick access to all major sections.
+
+---
+
+# 13. DATABASE AND BACKEND
+
+Build a proper backend and database.
+
+Preferred technology stack:
+
+Frontend:
+- React
+- Next.js
+- TypeScript
+- Tailwind CSS
+
+Backend:
+- Next.js server-side functionality or an appropriate backend framework.
+
+Database:
+- PostgreSQL or Supabase.
+
+Authentication:
+- Supabase Authentication.
+
+Use a scalable database structure.
+
+Suggested tables:
+
+1. users
+2. profiles
+3. subjects
+4. topics
+5. subtopics
+6. study_notes
+7. study_resources
+8. questions
+9. question_options
+10. question_explanations
+11. practice_sessions
+12. mock_examinations
+13. exam_attempts
+14. exam_answers
+15. bookmarks
+16. incorrect_questions
+17. topic_progress
+18. user_analytics
+19. revision_history
+
+Implement appropriate:
+- Database relationships.
+- Foreign keys.
+- Indexes.
+- Authentication.
+- Row-level security.
+- Data validation.
+- Error handling.
+
+Every student must have a separate private progress record.
+
+---
+
+# 14. ADMIN PANEL
+
+Create an administrator dashboard.
+
+The administrator should be able to:
+
+- Add subjects.
+- Add topics.
+- Add subtopics.
+- Add study notes.
+- Add YouTube resources.
+- Add external study resources.
+- Create MCQs.
+- Edit MCQs.
+- Delete MCQs.
+- Set question difficulty.
+- Categorize questions.
+- Import questions in bulk using CSV or JSON.
+- Update syllabus content.
+- View user statistics.
+- Monitor platform usage.
+
+Include a question validation system to prevent duplicate or incomplete questions.
+
+Students must not have administrator permissions.
+
+---
+
+# 15. QUALITY AND CONTENT ACCURACY
+
+This requirement is extremely important.
+
+Do not prioritize website appearance over educational quality.
+
+The entire platform must be technically accurate.
+
+Follow these rules:
+
+1. Use the official HEC NSCT syllabus as the primary curriculum.
+2. Cover every listed topic.
+3. Do not invent official examination questions.
+4. Clearly distinguish practice questions from official questions.
+5. Do not claim that third-party resources are officially endorsed by HEC.
+6. Do not fabricate study-resource links.
+7. Do not use incorrect technical definitions.
+8. Avoid duplicate MCQs.
+9. Ensure each question has one unambiguous correct answer.
+10. Include detailed explanations.
+11. Give special attention to high-weightage subjects.
+12. Maintain a balance between theoretical and practical questions.
+
+Create a content coverage tracker that verifies whether every official syllabus topic has:
+- Study notes.
+- Learning resources.
+- Practice questions.
+- Advanced questions.
+- Expert questions.
+
+Display content availability honestly.
+
+Never label a subject 100% complete when its topics or learning materials are missing.
+
+---
+
+# 16. OFFICIAL REFERENCES
+
+Use the following as the primary official reference:
+
+HEC NSCT Official Portal:
+https://nsct.hec.gov.pk/
+
+Official Areas of Competencies:
+https://nsct.hec.gov.pk/AreasOfCompetencies
+
+Official Competency Framework PDF:
+https://nsct.hec.gov.pk/Area%20of%20Competencies%20-%20National%20Skill%20Competency%20Test.pdf
+
+Check these sources before implementing syllabus information.
+
+The website must be independent and must not falsely represent itself as an official HEC website.
+
+Add this disclaimer:
+
+"NSCT Mastery is an independent educational preparation platform. It is not affiliated with, endorsed by, or operated by the Higher Education Commission (HEC), PSEB, P@SHA, or Virtual University of Pakistan."
+
+---
+
+# 17. DEVELOPMENT EXECUTION PLAN
+
+Do not simply generate a homepage and stop.
+
+Develop the entire application in structured phases.
+
+PHASE 1:
+- Project setup.
+- Design system.
+- Responsive navigation.
+- Landing page.
+- Authentication.
+
+PHASE 2:
+- Complete syllabus architecture.
+- All 10 subjects.
+- Topic and subtopic navigation.
+- Study resource library.
+
+PHASE 3:
+- Study notes.
+- Learning materials.
+- YouTube resources.
+- External documentation.
+
+PHASE 4:
+- MCQ database.
+- Practice engine.
+- Difficulty filtering.
+- Question explanations.
+
+PHASE 5:
+- Full-length mock examinations.
+- Countdown timer.
+- Question navigation.
+- Automated scoring.
+- Results analysis.
+
+PHASE 6:
+- Student dashboard.
+- Progress tracking.
+- Analytics.
+- Revision system.
+
+PHASE 7:
+- Admin dashboard.
+- Content management.
+- Database optimization.
+- Security.
+
+PHASE 8:
+- Complete testing.
+- Fix all bugs.
+- Validate links.
+- Test responsiveness.
+- Test authentication.
+- Test database operations.
+- Test examination scoring.
+
+---
+
+# 18. FINAL DEVELOPMENT REQUIREMENTS
+
+I want a fully working website.
+
+Do not create placeholder buttons that do nothing.
+
+Do not create fake dashboards with hardcoded statistics.
+
+Do not create empty subject pages.
+
+Do not leave major features as visual-only demonstrations.
+
+Every navigation link must work.
+
+Every subject must open.
+
+Every topic must have its own content page.
+
+Every practice session must function.
+
+Every examination must calculate scores correctly.
+
+Every student's progress must be saved.
+
+All external study resources must be clickable.
+
+The application must be easy to expand with additional MCQs and study material.
+
+If the entire project cannot be completed in one generation, continue implementing it phase by phase without discarding previously completed work.
+
+Before declaring the project complete, run the application, test all major user flows, identify errors, and fix them.
+
+FIRST TASK:
+
+Start by creating the complete project architecture, database schema, professional design system, landing page, and the complete 10-subject NSCT syllabus structure.
+
+Then continue implementing the remaining features systematically.
+
+The ultimate objective is to create one of the most comprehensive and academically rigorous independent NSCT preparation platforms available to Pakistani computing students.
